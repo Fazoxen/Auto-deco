@@ -1,16 +1,13 @@
 {
-    "geode": "5.11.2",
+    "geode": "6.0.0",
     "gd": {
-        "win": "2.2081",
-        "mac": "2.2081",
-        "android": "2.2081",
-        "ios": "2.2081"
+        "win": "2.2091"
     },
-    "id": "rayjazz.auto-deco",
-    "name": "Auto Deco",
-    "version": "v1.0.0",
-    "developer": "rayjazz",
-    "description": "Pick a theme and apply it to the whole level: background colours, animated pulses, screen shake, and a drifting background layer.",
+    "id": "fazoxengd.auto-deco-port",
+    "name": "Auto Deco PORT 2.2091",
+    "version": "v1.0.1",
+    "developer": "FazoxenGD",
+    "description": "Original Auto Deco mod created by rayjazz. Ported and adapted for Geometry Dash 2.2091 by FazoxenGD, with assistance from Claude. Pick a theme and apply it to the whole level: background colours, animated pulses, screen shake, and a drifting background layer. Please report any crashes or bugs.",
     "settings": {
         "theme-title": {
             "type": "title",
@@ -68,7 +65,7 @@
             "max": 600,
             "control": {
                 "slider": true,
-                "slider-step": 10
+            "slider-step": 10
             }
         }
     }
